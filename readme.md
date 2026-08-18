@@ -2,7 +2,7 @@
 
 ## 📌 Project Title
 
-Transforming Wireframes into Static Web Pages
+Creating a Static Web Pages
 
 ## 📖 Project Overview
 
